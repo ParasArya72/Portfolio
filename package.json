@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "postinstall": "npm --prefix backend install --omit=dev && vite build",
     "build": "npm --prefix backend install --omit=dev && vite build",
     "start": "node backend/server.js",
     "lint": "eslint .",
