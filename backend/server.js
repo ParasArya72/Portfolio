@@ -302,8 +302,8 @@ app.get("/api/graphics/images", async (req, res) => {
 const DIST_DIR = path.resolve(__dirname, "..", "dist");
 app.use(express.static(DIST_DIR));
 
-// SPA fallback for React frontend routes (Express 5 syntax)
-app.get("/{*splat}", (req, res, next) => {
+// SPA fallback for React frontend routes
+app.use((req, res) => {
   if (req.path.startsWith("/api/")) {
     return res.status(404).json({
       success: false,
@@ -315,6 +315,6 @@ app.get("/{*splat}", (req, res, next) => {
 
 const PORT = process.env.PORT || 4000;
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server running on port ${PORT}`);
 });
