@@ -90,7 +90,7 @@ const CreativeAbout = () => {
                   Graphic &amp; Video Editor
                 </p>
                 <p className="uppercase text-base sm:text-lg md:text-xl">
-                  Shooting &amp; Brand Designer • India
+                  Visual Designer • India
                 </p>
               </div>
               <div className="flex gap-8">
