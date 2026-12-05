@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "daisyui";
+
+@font-face {
+    font-family: "CalSans";
+    src: url(/font/CalSans-Regular.ttf);
+}
+
+* {
+    font-family: "CalSans";
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+@keyframes downloadBounce {
+    0%, 100% { 
+        transform: translateY(0) 
+    }
+          50% { 
+        transform: translateY(-6px) 
+    }
+}
+@keyframes freelanceAnim {
+     0%{
+        transform: translateX(0);
+    }
+   
+    50%{
+        transform: translateX(6px);
+    }
+    
+    100%{
+         transform: translateX(0px);
+
+     }
+}
